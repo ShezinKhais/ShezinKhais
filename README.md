@@ -5,10 +5,10 @@
 
 Computer science graduate building small, focused things: developer tooling and
 research-analysis utilities in Python, Android apps in Kotlin, full-stack web
-work in Node, and AR in Unity. I try to make the tools genuinely usable rather than demos, so
-they carry test suites and READMEs that explain both how they work and where
-they fall short, and the Python ones run their tests in GitHub Actions on every
-push.
+work in Node, and AR in Unity. I try to make the tools genuinely usable rather
+than demos, so they carry test suites and READMEs that explain both how they
+work and where they fall short, and the Python ones run their tests in GitHub
+Actions on every push.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shezinkhais.github.io-3776AB?style=flat-square&logo=githubpages&logoColor=white)](https://shezinkhais.github.io/)
 [![Email](https://img.shields.io/badge/Email-shezinkhais%40gmail.com-informational?style=flat-square&logo=gmail&logoColor=white)](mailto:shezinkhais@gmail.com)
@@ -29,18 +29,6 @@ infrastructure rather than an external API, and no video, audio or transcript is
 ever stored.
 
 *FastAPI · React · PostgreSQL · local LLM inference*
-
-**[Clearlane](https://github.com/ShezinKhais/clearlane)**
-
-An Android routing app that looks for the least congested way to a destination
-instead of the quickest one, and tells you exactly what the calm route costs in
-minutes. Built for the UAE, where five motorways run the same direction a few
-kilometres apart and a routing API asked for alternatives will never offer you
-the far one. Includes a driving screen with speed against the posted limit and
-warnings from 1,566 real camera positions, plus a congestion model, a drive
-score, and Salik tariff windows. 102 tests across the pure-Kotlin modules.
-
-*Kotlin · Jetpack Compose · MapLibre · routing and congestion modelling*
 
 **[Pearl Hunters AR](https://github.com/ShezinKhais/pearl-hunters-ar)**
 
@@ -130,6 +118,7 @@ function and threshold, including the approach that looked safe and was not.
 | [Hypothesisgraveyard](https://github.com/ShezinKhais/Hypothesisgraveyard) | Finds scientific hypotheses that were published and then never meaningfully engaged with by later citations. |
 | [argumentminer](https://github.com/ShezinKhais/argumentminer) | Extracts claims, premises, and the phrasing of eight logical fallacies from argumentative text, and lays the structure out as a readable report. |
 | [federated-aml](https://github.com/ShezinKhais/federated-aml) | Federated Averaging (FedAvg) for fraud detection across simulated banks: models train locally, only weights are shared. |
+| PlantUp | Android plant-care app in Kotlin on a Firebase realtime backend: entry screens, a live dashboard and a care-streak system. Team project, no public repo. |
 
 ---
 
