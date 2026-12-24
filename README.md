@@ -34,11 +34,15 @@ ever stored.
 
 A passthrough AR treasure hunt for the Meta Quest 3, built solo and themed on
 Gulf pearl diving. You solve riddles to find clues placed around your own room,
-then step through a portal into an underwater dhow wreck. The 3D models and the
-character voice lines are mine as well. Standalone headset performance came from
-triangle budgets, LODs, GPU instancing and texture compression rather than from
-turning the detail down, and there is a phone fallback for anyone without a
-headset.
+then step through a portal into an underwater dhow wreck. Runs as PC VR on a Quest 3 over Quest Link, and falls back to keyboard and
+mouse with no headset at all. The world is generated from code rather than
+placed by hand: a Gerstner-wave sea with shore foam, vertex-animated fish and
+seagrass, and a boat, reef and creatures modelled by Blender scripts. The
+guide's 82 lines of English and Gulf Arabic come from a text-to-speech
+pipeline I wrote, which feeds Arabic terms to the voice in Arabic script so a
+word like fattam is pronounced properly inside an English sentence, and his
+jaw is driven by an amplitude envelope taken from the clip. 100 EditMode tests
+cover the game flow, scoring, hints and quiz.
 
 *Unity · C# · AR Foundation · Meta Quest 3*
 
